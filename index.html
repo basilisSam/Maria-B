@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kanban Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Kanban Board</h1>
+  </header>
+
+  <main>
+  <div id="board-container" class="board-container">
+
+    <div class="list-column" id="todo-column">
+      <h2>To Do</h2>
+
+      <form id="todo-form">
+        <input 
+          id="todo-title-input" 
+          type="text" 
+          placeholder="New task title..." 
+        />
+        <button type="submit">Add</button>
+      </form>
+
+      <div class="tasks"></div>
+    </div>
+
+    <div class="list-column" id="inprogress-column">
+      <h2>In Progress</h2>
+
+      <form id="inprogress-form">
+        <input 
+          id="inprogress-title-input" 
+          type="text" 
+          placeholder="New task title..." 
+        />
+        <button type="submit">Add</button>
+      </form>
+
+      <div class="tasks"></div>
+    </div>
+
+    <div class="list-column" id="done-column">
+      <h2>Done</h2>
+
+        <form id="done-form">
+            <input 
+            id="done-title-input" 
+            type="text" 
+            placeholder="New task title..." 
+            />
+            <button type="submit">Add</button>
+        </form>
+
+      <div class="tasks"></div>
+    </div>
+
+  </div>
+</main>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
